@@ -15,8 +15,6 @@ book:
       chapters:
         - intro_calib.qmd
         - calib.qmd
-    - intro.qmd
-    - summary.qmd
     - references.qmd
 
 bibliography: references.bib
