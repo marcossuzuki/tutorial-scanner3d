@@ -4,7 +4,8 @@ project:
 book:
   title: "Tutorial - Scanner3D FreeSCAN Combo"
   author: "Marcos Seiti Suzuki"
-  date: "16/12/2026"
+  date: 2026-12-18
+  date-format: "DD/MM/YYYY"
   chapters:
     - index.qmd
     - dados_tecnicos.qmd
