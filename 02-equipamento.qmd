@@ -40,8 +40,8 @@ O FreeScan Combo é um scanner 3D a laser portátil desenvolvido pela SHINING 3D
 - - 4
   - Botão de Zoom
   - Ajuste do tamanho dos dados exibidos na janela de visualização
-    * Pressione e segure o botão para cima: ativa/desativa a função de visualização ampliada local .
-    * Pressione e segure o botão para cima: ativa/desativa a função de bloqueio de visualização .
+    * Pressione e segure o botão para cima: ativa/desativa a função de visualização ampliada local.
+    * Pressione e segure o botão para cima: ativa/desativa a função de bloqueio de visualização.
 
 {.hover}
 :::

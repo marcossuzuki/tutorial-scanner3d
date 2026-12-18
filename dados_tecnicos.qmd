@@ -30,7 +30,7 @@
 - - **Velocidade de digitalização**
   - Até 3.600.000 pontos/s
 
-- - *Peso*
+- - **Peso**
   - 620g
 
 - - **Certificação de Precisão**
