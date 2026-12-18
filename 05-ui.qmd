@@ -5,7 +5,7 @@
 ## Interface do Modo Laser
 ![](fig\laserscan-interface-pic-en.png)
 
-:::{.list-table}
+:::{.list-table  tbl-colwidths="[5,20,75]"}
 - - nº
   - Função
   - Descrição
@@ -85,7 +85,7 @@
 ## Interface do Modo IR
 ![](fig\invisiblelightscan-interface-pic-en.png)
 
-:::{.list-table}
+:::{.list-table tbl-colwidths="[5,20,75]"}
 - - nº
   - Função
   - Descrição

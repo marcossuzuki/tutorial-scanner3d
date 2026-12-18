@@ -1,0 +1,38 @@
+# Dados técnicos
+
+
+::: {.list-table header-rows=0}
+
+- - **Varredura de alta velocidade**
+  - 26 linhas de laser
+
+- - **Varredura detalhada**
+  - 7 linhas laser
+
+- - **Furos profundos**
+  - 1 linha laser
+
+- - **Sem digitalização de marcadores**
+  - Modo infravermelho
+
+- - **Precisão**
+  - 0,02 mm
+
+- - **Precisão Volumétrica**
+  - 0,02 + 0,033 mm/m
+
+- - **Max. FOV**
+  - 520 × 510 mm / 600 × 600 mm
+
+- - **Distância entre pontos**
+  - 0,05 ~ 10 mm / 0,1 ~ 3 mm
+
+- - **Velocidade de digitalização**
+  - Até 3.600.000 pontos/s
+
+- - *Peso*
+  - 620g
+
+- - **Certificação de Precisão**
+  - Certificado VDI/VDE 2634 Parte 3 e ISO 10360 (Testado em laboratório de precisão acreditado pela ISO/IEC 17025)
+:::

@@ -7,6 +7,7 @@ book:
   date: "16/12/2026"
   chapters:
     - index.qmd
+    - dados_tecnicos.qmd
     - 02-equipamento.qmd
     - 03-conexao.qmd
     - 04-requisitos.qmd
@@ -27,6 +28,7 @@ format:
     include-after-body: font-toggle.html
   pdf:
     documentclass: scrreprt
+    tbl-colwidths: auto
 
 
 

@@ -12,7 +12,7 @@ O FreeScan Combo é um scanner 3D a laser portátil desenvolvido pela SHINING 3D
 
 
 
-::: {.list-table}
+::: {.list-table tbl-colwidths="[5,20,75]"}
 - - nº
   - Nome
   - Descrição
