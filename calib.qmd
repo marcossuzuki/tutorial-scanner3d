@@ -1,0 +1,69 @@
+## Calibração
+
+Siga os passos indicados pelo assistente de calibração no lado direito da interface.
+
+::: {.callout-warning}
+## Cuidado
+
+Entre em contato com o suporte técnico se a mensagem **"Arquivo de calibração de laser incorreto"** for exibida.
+:::
+
+## Calibração rápida
+
+**Etapas**
+
+1. Coloque a placa de calibração na horizontal.
+2. Posicione o scanner na mesma direção mostrada na figura.
+3. Alinhe o ponto central do dispositivo com o ponto central do círculo cinza na placa de calibração.
+4. Pressione o botão Iniciar no scanner ou clique em Calibrar na interface para iniciar a calibração.
+
+![](fig\img-combo-quickcalib-en-125.png)
+
+5. Mova o dispositivo lentamente e ajuste a distância entre o scanner e a placa de calibração de acordo com a caixa indicadora de altura.
+6. Continue movendo até que todas as caixas de altura fiquem verdes.
+7. Ajuste a posição do scanner de acordo com as instruções na interface do software. Repita os passos 4 e 5 para concluir a calibração para as direções restantes.
+8. Verifique o resultado da calibração.
+
+![](fig\img-cali-success-en-210.png)
+
+::: {.callout-note}
+## Observação
+
+* Por favor, calibre novamente se a calibração falhar.
+* Durante o processo de calibração, certifique-se de que não haja um grande número de marcadores ao redor da placa de calibração, para não afetar a precisão da calibração.
+* Caso a calibração ainda falhe após várias tentativas, entre em contato com o fornecedor ou com o suporte técnico .
+:::
+
+A barra de navegação na parte superior da interface exibirá o tempo de calibração quando a calibração for concluída com sucesso. Se nenhuma outra calibração for realizada dentro de 7 dias após a conclusão da calibração anterior, a mensagem "Realize a calibração para garantir a precisão da digitalização" será exibida.
+
+![](fig\img-calibration-time-en-201.png)
+
+## Calibração de Plano a Laser
+
+Recomenda-se realizar a calibração do plano laser quando o dispositivo apresentar ruído excessivo ou falhas de digitalização durante o processo de escaneamento.
+
+::: {.callout-note}
+## Observação
+
+Antes de usar, ative a **Laser Plane Calibration** em **Settings > Laser Scan Settings**.
+:::
+
+![](fig\img-laser-calib-cn.png)
+
+1. Por favor, fixe os marcadores antes da calibração:
+
+* Um plano sólido não refletor de cor clara
+* Dentro de uma faixa de 600 mm × 800 mm
+* Fixe pelo menos 16 marcadores, cada um com 6 mm de tamanho.
+* Espaçamento entre marcadores externos: 200 - 300 mm
+* Espaçamento entre marcadores internos: 100 - 150 mm
+
+::: {.callout-warning}
+## Cuidado
+
+Não fixe os marcadores em superfícies com relevos ou irregularidades.
+:::
+
+2. Alinhe os marcadores anexados e posicione o dispositivo de acordo com a direção mostrada no diagrama, com o ponto central correspondendo aos marcadores anexados. Ajuste a altura para preencher a barra de altura na interface do software até que ela fique verde.
+
+![](fig\img-combo-lasercalib-cn-212.png)

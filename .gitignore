@@ -1,6 +1,7 @@
 .env
 .quarto
 _*
+!_quarto.yml
 convert_svg2png.py
 /.quarto/
 **/*.quarto_ipynb

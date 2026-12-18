@@ -1,0 +1,34 @@
+# Calibração
+
+## Introdução: Calibração
+
+É possível reajustar os parâmetros do dispositivo por meio da calibração, o que garante não apenas a precisão do dispositivo, mas também a qualidade da digitalização.
+
+:::{.callout-note}
+
+# **Nota**
+
+
+ * **A calibração** é necessária nas seguintes condições:
+    - Primeira uso do dispositivo.
+    - O scanner foi severamente sacudido ou vibrado durante o transporte.
+    - O scanner está sendo usado pela primeira vez ou não está sendo usado por um longo período de tempo (1 a 2 semanas).
+    - A precisão diminuiu durante a digitalização, podendo ocorrer falhas frequentes de alinhamento ou a incapacidade de identificar marcadores.
+    - Os dados adquiridos estão incompletos ou a qualidade dos dados digitalizados diminuiram durante a digitalização.
+
+:::
+
+:::{.callout-warning}
+
+# **Cuidado**
+
+* Não limpe a placa de calibração com líquidos químicos.
+* Não coloque objetos pesados ​​ou itens diversos sobre a placa de calibração.
+* Após usar a placa de calibração, coloque-a dentro do saco de flanela.
+* A placa de calibração só pode ser usada para a calibração do dispositivo.
+* Mantenha a placa de calibração longe de substâncias corrosivas, metais e objetos pontiagudos para evitar corrosão ou danos.
+* Certifique-se de que os marcadores na placa de calibração não estejam danificados ou manchados e que a parte frontal da placa de calibração esteja limpa e sem arranhões.
+* A placa de calibração é compatível com o scanner. A calibração com uma placa incompatível resultará em imprecisão ou na impossibilidade de obter dados digitalizados corretos.
+* Após ligar o dispositivo, aqueça-o até a temperatura adequada antes da calibração para garantir exatidão e precisão.
+
+:::
