@@ -5,9 +5,9 @@
 :::{tbl-colwidths="[10,90]"}
 |Simbolo	                |Descrição|
 |:-------:                |-----------|
-|![](fig\info.svg)	    |**Nota:** Este símbolo é utilizado para fornecer informações adicionais sobre o produto.|
-|![](fig\warn.svg)	    |**Atenção:** Este símbolo serve para alertá-lo sobre operações incorretas que podem danificar o dispositivo ou resultar em perda de dados. Quaisquer danos resultantes de uso indevido não são cobertos pela garantia.|
-|![](fig\danger.svg)    |**Aviso:** Este símbolo é usado para informá-lo sobre os riscos potenciais que podem resultar em ferimentos graves e outros incidentes de segurança.|
+|![](fig\info.png)	    |**Nota:** Este símbolo é utilizado para fornecer informações adicionais sobre o produto.|
+|![](fig\warn.png)	    |**Atenção:** Este símbolo serve para alertá-lo sobre operações incorretas que podem danificar o dispositivo ou resultar em perda de dados. Quaisquer danos resultantes de uso indevido não são cobertos pela garantia.|
+|![](fig\danger.png)    |**Aviso:** Este símbolo é usado para informá-lo sobre os riscos potenciais que podem resultar em ferimentos graves e outros incidentes de segurança.|
 : {.hover}
 :::
 
@@ -33,12 +33,14 @@ Agradecemos por utilizar os produtos da SHINING 3D TECH CO., LTD. (doravante den
 
 * Em caso de dúvidas sobre o conteúdo desta Declaração e a aplicação da Documentação de Utilização do Produto, entre em contato conosco através das informações de contato fornecidas no Manual do Usuário. Agradecemos sua cooperação e apoio! Esperamos que nossos produtos lhe proporcionem uma ótima experiência de uso.
 
+* Documento baseado na versão online em inglês @shining3d2026getting.
+
 ## Contato do Fornecedor
 
 **Prumo Tech**
 
-Henrique Moreira - Diretor Comercial<br>
-![](fig\celular.svg){width=3%} +55 11 94559-1181<br>
-![](fig\whatsapp.svg){width=3%} +55 11 2311-3656<br>
-![](fig\email.svg){width=3%} henrique.moreira@prumotech.com.br<br>
-![](fig\www.svg){width=3%} www.prumotech.ccom.br
+Henrique Moreira - Diretor Comercial  
+![](fig\celular.png){width=3%} +55 11 94559-1181  
+![](fig\whatsapp.png){width=3%} +55 11 2311-3656  
+![](fig\email.png){width=3%} henrique.moreira@prumotech.com.br  
+![](fig\www.png){width=3%} www.prumotech.ccom.br
