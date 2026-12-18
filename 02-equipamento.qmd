@@ -1,0 +1,47 @@
+# Equipamento
+
+O FreeScan Combo é um scanner 3D a laser portátil desenvolvido pela SHINING 3D. O scanner suporta os modos laser e infravermelho (IR). O modo laser é usado principalmente para digitalização industrial; o modo IR é usado principalmente para digitalização de retratos e objetos.
+
+## Aparência
+
+
+|Aparência|Botão|
+|:-------:|:-----:|
+|![](fig\combo-appearance3-pic.png)|![](fig\combo-appearance2-pic.png)|
+: {.hover}
+
+<br>
+
+::: {.list-table}
+- - nº
+  - Nome
+  - Descrição
+
+- - 1
+  - Indicador de distância de digitalização/Indicador de energia
+  - O scanner só pode ser operado após o indicador de energia acender.
+    Indicador de distância de escaneamento:
+    * Vermelho: muito perto
+    * Amarelo: relativamente perto
+    * Verde: distância adequada
+    * Verde-azulado: relativamente longe
+    * Azul: muito longe
+
+- - 2
+  - Botão de digitalização
+  - * **1x Click:** Visualizar/Iniciar digitalização/Pausar digitalização.
+    * **2x Click:** abre o menu e, nesse momento, o botão de digitalização passa a ser o botão de confirmação.
+    * **Pressione e segure:** alterna entre os modos de fonte.
+
+- - 3
+  - Botão de brilho da câmera
+  - /
+
+- - 4
+  - Botão de Zoom
+  - Ajuste do tamanho dos dados exibidos na janela de visualização
+    * Pressione e segure o botão para cima: ativa/desativa a função de visualização ampliada local .
+    * Pressione e segure o botão para cima: ativa/desativa a função de bloqueio de visualização .
+
+{.hover}
+:::

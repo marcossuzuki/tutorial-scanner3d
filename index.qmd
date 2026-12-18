@@ -1,0 +1,44 @@
+# Bem-vindo
+
+## Convenções de símbolos
+
+:::{tbl-colwidths="[10,90]"}
+|Simbolo	                |Descrição|
+|:-------:                |-----------|
+|![](fig\info.svg)	    |**Nota:** Este símbolo é utilizado para fornecer informações adicionais sobre o produto.|
+|![](fig\warn.svg)	    |**Atenção:** Este símbolo serve para alertá-lo sobre operações incorretas que podem danificar o dispositivo ou resultar em perda de dados. Quaisquer danos resultantes de uso indevido não são cobertos pela garantia.|
+|![](fig\danger.svg)    |**Aviso:** Este símbolo é usado para informá-lo sobre os riscos potenciais que podem resultar em ferimentos graves e outros incidentes de segurança.|
+: {.hover}
+:::
+
+## Declaração de Propriedade Intelectual e Isenção de Responsabilidade
+
+Agradecemos por utilizar os produtos da SHINING 3D TECH CO., LTD. (doravante denominada “SHINING 3D”). Antes de utilizar os produtos, leia e compreenda atentamente esta declaração. Ao utilizar este produto, você concorda integralmente com esta declaração e compromete-se a cumprir as normas aplicáveis.
+
+* O conteúdo do Manual de Instruções e do Manual do Usuário (doravante denominados coletivamente como "Documentação de Uso do Produto") é fundamental para sua segurança pessoal, seus direitos legais e suas responsabilidades. Antes de usar os produtos, certifique-se de ter lido atentamente a Documentação de Uso do Produto e de utilizá-los corretamente, de acordo com as instruções ali contidas. Recomendamos também que os produtos sejam operados por técnicos profissionais treinados.
+
+* Inspecione e/ou faça a manutenção do produto antes de usá-lo. Se o produto estiver danificado, deformado ou apresentar qualquer outra condição anormal, pare de usá-lo imediatamente e entre em contato com o serviço pós-venda para manutenção. A SHINING 3D não se responsabiliza por quaisquer problemas causados ​​pela sua negligência em inspecionar ou fazer a manutenção do produto em tempo hábil.
+
+* A SHINING 3D não garante a aplicabilidade dos resultados obtidos com o uso dos produtos, sendo de sua responsabilidade verificar a qualidade e a funcionalidade dos mesmos. Você deve verificar cuidadosamente se os resultados atendem às suas necessidades antes de utilizá-los, sendo de sua inteira responsabilidade. Em caso de danos decorrentes do uso dos produtos, você arcará com os riscos correspondentes, e a SHINING 3D não se responsabilizará por quaisquer danos.
+
+* A SHINING 3D detém todos os direitos de propriedade intelectual sobre o conteúdo deste documento, sendo você o único responsável por quaisquer consequências. Sem o consentimento prévio e por escrito da SHINING 3D, é proibido copiar, transmitir, publicar, adaptar, compilar ou traduzir qualquer conteúdo da Documentação de Uso do Produto, em qualquer formato e para qualquer finalidade.
+
+* A Documentação de Uso do Produto serve como guia para instalação, operação e manutenção do produto, e não como garantia de qualidade. A SHINING 3D se empenha ao máximo para garantir a aplicabilidade da Documentação de Uso do Produto, mas reserva-se o direito de interpretação final. Imagens e diagramas presentes na documentação são apresentados para facilitar a compreensão do usuário. Em caso de inconsistência entre as imagens ou diagramas e o produto físico, prevalecerá este último. Além das disposições legais e regulamentares obrigatórias, o conteúdo da Documentação de Uso do Produto está sujeito a alterações sem aviso prévio.
+
+* A SHINING 3D não se responsabiliza por quaisquer danos e/ou perdas causados ​​por fatores humanos, fatores ambientais, armazenamento e uso inadequados ou quaisquer outros fatores que não sejam decorrentes da qualidade do produto. A SHINING 3D também não se responsabiliza por quaisquer perdas indiretas de lucros, danos à reputação e outras perdas econômicas indiretas. Exceto quando expressamente previsto em lei ou regulamento, a responsabilidade total assumida pela SHINING 3D (independentemente da causa) não excederá o preço de compra dos produtos pago por você à SHINING 3D.
+
+* Quaisquer disputas decorrentes desta Declaração e da Documentação de Uso do Produto serão regidas pelas leis da República Popular da China, excluindo-se as normas de conflito de leis. Caso alguma disposição esteja em conflito com a legislação aplicável, tal disposição será reinterpretada em total conformidade com a lei, permanecendo válidas as demais disposições.
+
+* Todas as disputas entre você e a SHINING 3D que surgirem deverão ser resolvidas, em primeiro lugar, de forma amigável por meio de negociação. Caso uma disputa não possa ser resolvida por meio de negociação amigável, qualquer uma das partes poderá submeter a disputa ao Tribunal do Distrito de Xiaoshan, Cidade de Hangzhou, Província de Zhejiang, República Popular da China, para litígio e resolução.
+
+* Em caso de dúvidas sobre o conteúdo desta Declaração e a aplicação da Documentação de Utilização do Produto, entre em contato conosco através das informações de contato fornecidas no Manual do Usuário. Agradecemos sua cooperação e apoio! Esperamos que nossos produtos lhe proporcionem uma ótima experiência de uso.
+
+## Contato do Fornecedor
+
+**Prumo Tech**
+
+Henrique Moreira - Diretor Comercial<br>
+![](fig\celular.svg){width=3%} +55 11 94559-1181<br>
+![](fig\whatsapp.svg){width=3%} +55 11 2311-3656<br>
+![](fig\email.svg){width=3%} henrique.moreira@prumotech.com.br<br>
+![](fig\www.svg){width=3%} www.prumotech.ccom.br

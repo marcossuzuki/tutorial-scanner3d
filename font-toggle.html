@@ -1,0 +1,195 @@
+<style>
+  /* Botão e menu fixos na tela (independente do tema Quarto) */
+  .gb-settings-wrapper {
+    position: fixed;
+    top: 14px;
+    right: 20px;
+    z-index: 9999;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .gb-toggle-btn {
+    background-color: var(--gb-menu-bg, #ffffff);
+    color: var(--gb-menu-text, #333333);
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s ease;
+  }
+  .gb-toggle-btn:hover {
+    transform: scale(1.05);
+  }
+  .gb-dropdown {
+    display: none;
+    position: absolute;
+    top: 42px;
+    right: 0;
+    width: 220px;
+    background-color: var(--gb-menu-bg, #ffffff);
+    color: var(--gb-menu-text, #333333);
+    border: 1px solid rgba(128, 128, 128, 0.25);
+    border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+    font-size: 14px;
+  }
+  .gb-dropdown.open {
+    display: block;
+  }
+  .gb-row {
+    display: flex;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+  }
+  .gb-row:last-child {
+    border-bottom: none;
+  }
+  .gb-opt-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: inherit;
+    padding: 10px 6px;
+    cursor: pointer;
+    text-align: center;
+  }
+  .gb-opt-btn:hover {
+    background-color: rgba(128, 128, 128, 0.12);
+  }
+  .gb-opt-btn.active {
+    color: #0d6efd;
+    font-weight: 700;
+  }
+
+  /* Temas de Cor */
+  html[data-reader-theme="white"] {
+    --bs-body-bg: #ffffff;
+    --bs-body-color: #212529;
+    --gb-menu-bg: #ffffff;
+    --gb-menu-text: #333333;
+  }
+  html[data-reader-theme="sepia"] {
+    --bs-body-bg: #f3eacb;
+    --bs-body-color: #5b4636;
+    --gb-menu-bg: #f8f1d8;
+    --gb-menu-text: #5b4636;
+  }
+  html[data-reader-theme="sepia"] body,
+  html[data-reader-theme="sepia"] .sidebar,
+  html[data-reader-theme="sepia"] #quarto-header {
+    background-color: #f3eacb !important;
+    color: #5b4636 !important;
+  }
+  html[data-reader-theme="night"] {
+    --bs-body-bg: #1c1f2b;
+    --bs-body-color: #bdcadb;
+    --gb-menu-bg: #252938;
+    --gb-menu-text: #bdcadb;
+  }
+  html[data-reader-theme="night"] body,
+  html[data-reader-theme="night"] .sidebar,
+  html[data-reader-theme="night"] #quarto-header {
+    background-color: #1c1f2b !important;
+    color: #bdcadb !important;
+  }
+
+  /* Família de Fonte */
+  html[data-reader-font="serif"] main#quarto-document-content {
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  html[data-reader-font="sans"] main#quarto-document-content {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+</style>
+
+<div class="gb-settings-wrapper" id="gb-wrapper">
+  <button type="button" class="gb-toggle-btn" id="gb-menu-trigger" title="Configurações de leitura">A</button>
+  <div class="gb-dropdown" id="gb-dropdown-menu">
+    <div class="gb-row">
+      <button type="button" class="gb-opt-btn" id="gb-font-dec" style="font-size: 12px;">A-</button>
+      <button type="button" class="gb-opt-btn" id="gb-font-inc" style="font-size: 17px;">A+</button>
+    </div>
+    <div class="gb-row">
+      <button type="button" class="gb-opt-btn" data-font="serif" style="font-family: Georgia, serif;">Serif</button>
+      <button type="button" class="gb-opt-btn" data-font="sans">Sans</button>
+    </div>
+    <div class="gb-row">
+      <button type="button" class="gb-opt-btn" data-theme="white">White</button>
+      <button type="button" class="gb-opt-btn" data-theme="sepia">Sepia</button>
+      <button type="button" class="gb-opt-btn" data-theme="night">Night</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  let state = {
+    zoom: parseInt(localStorage.getItem('gb-zoom')) || 100,
+    font: localStorage.getItem('gb-font') || 'sans',
+    theme: localStorage.getItem('gb-theme') || 'white'
+  };
+
+  function applySettings() {
+    document.documentElement.style.fontSize = state.zoom + '%';
+    document.documentElement.setAttribute('data-reader-font', state.font);
+    document.documentElement.setAttribute('data-reader-theme', state.theme);
+
+    localStorage.setItem('gb-zoom', state.zoom);
+    localStorage.setItem('gb-font', state.font);
+    localStorage.setItem('gb-theme', state.theme);
+
+    document.querySelectorAll('.gb-opt-btn[data-font]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.font === state.font);
+    });
+    document.querySelectorAll('.gb-opt-btn[data-theme]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.theme === state.theme);
+    });
+  }
+
+  const trigger = document.getElementById('gb-menu-trigger');
+  const dropdown = document.getElementById('gb-dropdown-menu');
+  const wrapper = document.getElementById('gb-wrapper');
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dropdown.classList.toggle('open');
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!wrapper.contains(e.target)) {
+      dropdown.classList.remove('open');
+    }
+  });
+
+  document.getElementById('gb-font-dec').addEventListener('click', () => {
+    state.zoom = Math.max(state.zoom - 10, 80);
+    applySettings();
+  });
+  document.getElementById('gb-font-inc').addEventListener('click', () => {
+    state.zoom = Math.min(state.zoom + 10, 150);
+    applySettings();
+  });
+
+  document.querySelectorAll('.gb-opt-btn[data-font]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.font = btn.dataset.font;
+      applySettings();
+    });
+  });
+
+  document.querySelectorAll('.gb-opt-btn[data-theme]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.theme = btn.dataset.theme;
+      applySettings();
+    });
+  });
+
+  applySettings();
+})();
+</script>

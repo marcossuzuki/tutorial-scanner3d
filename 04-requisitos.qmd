@@ -1,0 +1,26 @@
+# Requisitos do sistema
+
+## Hardware
+
+
+|Componente| Recomendação|
+|:--------:|:------------|
+|CPU       |Intel® Core™ i7-8700 ou superior|
+|Meemória RAM|6 GB ou mais|
+|Armazenamento| 32 GB ou mais|
+|GPU|NVIDIA GTX 3060 ou superios|
+|Sistema Operacional| Win 10，Win11 Pro e Win 11 Home (todos 64 bit)|
+: {.striped .hover}
+
+## GPU
+Recomenda-se o uso de uma placa de vídeo dedicada em vez de uma placa de vídeo integrada para melhor desempenho.
+
+**Desktop**
+
+* Conecte o monitor à porta da placa de vídeo dedicada na parte traseira do seu computador.
+
+**Laptop**
+
+* Inicie as **Configurações da NVIDIA** no seu laptop.
+
+* Em **Configurações 3D --> Gerenciar configurações 3D --> Configurações globais** , selecione **Processador NVIDIA de alto desempenho** e clique em **Aplicar**. 

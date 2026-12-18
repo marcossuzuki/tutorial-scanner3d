@@ -1,0 +1,169 @@
+# Interface de usuário
+
+::: {.panel-tabset}
+
+## Interface do Modo Laser
+![](fig\laserscan-interface-pic-en.png)
+
+:::{.list-table}
+- - nº
+  - Função
+  - Descrição
+- - 1
+  - Barra de Navegação
+  - * Dispositivo: Exibe o status do dispositivo: online/offline. Clique para reconectar quando o dispositivo estiver offline. 
+    
+    * Calibração: Clique para calibrar . 
+    
+    * Modo de digitalização: Escolha o modo de digitalização . 
+    
+    * Digitalização: Inicia o processo de digitalização . 
+    
+    * Pós-processamento: Inicia o pós-processamento após a geração da nuvem de pontos, que inclui a criação e edição da malha . 
+    
+    * Medição: Para medir seu modelo.
+
+- - 2
+  - Configurações e Feedback
+  - * Serviço de Engenharia Reversa
+    
+    * Links
+        * Site Oficial: Acesse o site oficial da Shining 3D para conhecer os produtos e informações da empresa.
+        * Facebook: Acesse a página da Shining 3D no Facebook para ver a apresentação dos produtos e outras informações.
+        * Plataforma de Suporte: Acesse a plataforma de suporte da Shining 3D para ver a apresentação dos produtos e outras informações.
+
+    * Configurações
+        * Modo Avançado: Marque a caixa para selecionar um espaçamento entre pontos menor ao criar um novo projeto^[No modo avançado, a distância mínima entre pontos no modo de varredura a laser é de 0,05 mm, e a distância mínima entre pontos no modo de varredura HD parcial é de 0,01 mm.].
+        * Experiência do Usuário: Para nos ajudar a melhorar a experiência do usuário, pedimos permissão para coletar informações sobre a experiência de uso.
+        * Configurações de Fábrica: Todas as configurações podem ser restauradas para as configurações iniciais e o software será reiniciado automaticamente.
+        * Idioma: Para definir o idioma exibido no software.
+        * Sobre: ​​Veja informações sobre a versão do software, informações de contato, etc.
+
+    * Ajuda 
+        * Manual do Usuário: Abra o manual do usuário.
+        * TeamViewer: Acesso rápido à assistência remota. Envie o ID e a senha na janela pop-up para a equipe de suporte técnico para obter assistência remota.
+
+- - 3
+  - Configurações de digitalização
+  - * Camera windows: Para visualizar a cena real durante a digitalização. Os parâmetros podem ser ajustados com precisão através da janela da câmera. 
+    * Project group: Para gerenciar projetos e o grupo de projetos. Para mais informações, consulte Projeto e Grupo de Projetos. 
+    * Scan Settings: Para definir os parâmetros de digitalização. Para mais informações, consulte Configurações.
+
+- - 4
+  - Memória/CPU/GPU
+  - * Mémoria restante.
+    * Uso da CPU: Se o programa em execução ocupar uma grande parte da CPU, recomenda-se fechar outros softwares.
+    * Uso da GPU
+
+- - 5
+  - Janela de visualização/digitalização
+  - Janela para visualizar a pré-visualização e digitalizar o modelo.
+
+- - 6
+  - Barra de ferramentas de edição
+  - Para mais informações, consulte Editar dados.
+
+- - 7
+  - Atalhos
+  - Mova o modelo rapidamente ou ajuste o ângulo através de teclas de atalho.
+
+- - 8
+  - Digitalizar e gerar nuvem de pontos
+  - Para mais informações, consulte Digitalização.
+
+- - 9
+  - Barra de ferramentas lateral
+  - Para mais informações, consulte as funções.
+
+- - 10
+  - Outras informações
+  - Para exibir informações sobre FPS, total de quadros, total de pontos, etc.
+
+: {.hover .striped}
+:::
+
+## Interface do Modo IR
+![](fig\invisiblelightscan-interface-pic-en.png)
+
+:::{.list-table}
+- - nº
+  - Função
+  - Descrição
+- - 1
+  - Barra de Navegação
+  - * Dispositivo: Exibe o status do dispositivo: online/offline. Clique para reconectar quando o dispositivo estiver offline. 
+    
+    * Calibração: Clique para calibrar . 
+    
+    * Modo de digitalização: Escolha o modo de digitalização . 
+    
+    * Digitalização: Inicia o processo de digitalização . 
+    
+    * Pós-processamento: Inicia o pós-processamento após a geração da nuvem de pontos, que inclui a criação e edição da malha . 
+    
+    * Medição: Para medir seu modelo.
+
+- - 2
+  - Configurações e Feedback
+  - Serviço de Engenharia Reversa
+    
+    * Links
+        * Site Oficial: Acesse o site oficial da Shining 3D para conhecer os produtos e informações da empresa.
+        * Facebook: Acesse a página da Shining 3D no Facebook para ver a apresentação dos produtos e outras informações.
+        * Plataforma de Suporte: Acesse a plataforma de suporte da Shining 3D para ver a apresentação dos produtos e outras informações.
+
+    * Configurações
+        * Modo Avançado: Marque a caixa para selecionar um espaçamento entre pontos menor ao criar um novo projeto^[No modo avançado, a distância mínima entre pontos no modo de varredura a laser é de 0,05 mm, e a distância mínima entre pontos no modo de varredura HD parcial é de 0,01 mm.].
+        * Experiência do Usuário: Para nos ajudar a melhorar a experiência do usuário, pedimos permissão para coletar informações sobre a experiência de uso.
+        * Configurações de Fábrica: Todas as configurações podem ser restauradas para as configurações iniciais e o software será reiniciado automaticamente.
+        * Idioma: Para definir o idioma exibido no software.
+        * Sobre: ​​Veja informações sobre a versão do software, informações de contato, etc.
+
+    * Ajuda 
+        * Manual do Usuário: Abra o manual do usuário.
+        * TeamViewer: Acesso rápido à assistência remota. Envie o ID e a senha na janela pop-up para a equipe de suporte técnico para obter assistência remota.
+
+- - 3
+  - Configurações de digitalização
+  - * Camera windows: Para visualizar a cena real durante a digitalização. Os parâmetros podem ser ajustados com precisão através da janela da câmera. 
+    * Project group: Para gerenciar projetos e o grupo de projetos. Para mais informações, consulte Projeto e Grupo de Projetos. 
+    * Scan Settings: Para definir os parâmetros de digitalização. Para mais informações, consulte Configurações.
+
+- - 4
+  - Informações do projeto
+  - Para exibir informações sobre o tamanho do objeto e o modo de alinhamento.
+
+- - 5
+  - Memória/CPU/GPU
+  - * Mémoria restante.
+    * Uso da CPU: Se o programa em execução ocupar uma grande parte da CPU, recomenda-se fechar outros softwares.
+    * Uso da GPU
+
+- - 6
+  - Janela de visualização/digitalização
+  - Janela para visualizar a pré-visualização e digitalizar o modelo.
+
+- - 7
+  - Barra de ferramentas de edição
+  - Para mais informações, consulte Editar dados.
+
+- - 8
+  - Atalhos
+  - Mova o modelo rapidamente ou ajuste o ângulo através de teclas de atalho.
+
+- - 9
+  - Digitalizar e gerar nuvem de pontos
+  - Para mais informações, consulte Digitalização.
+
+- - 10
+  - Barra de ferramentas lateral
+  - Para mais informações, consulte as funções.
+
+- - 11
+  - Outras informações
+  - Para exibir informações sobre FPS, total de quadros, total de pontos, etc.
+  
+: {.hover .striped}
+:::
+
+:::

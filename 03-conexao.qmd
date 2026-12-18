@@ -1,0 +1,31 @@
+## FreeScan Combo Conexão
+
+## Passo a passo da montagem do equipamento
+
+![Esquema](fig\conexao.png)
+
+**Passo 1:**  Conecte ao cabo de dados  ( 4 ) à porta de alimentação ( 1 ) e à porta USB tipo A ( 2 ). Os cabos e itens necessários estão na caixa junto com o scanner.
+
+**Passo 2:** Conecte o cabo de alimentação ( 6 ) ao adaptador de energia ( 7 ).
+
+**Passo 3:** Conecte o adaptador de energia ( 5 ) ao cabo de dados ( 4 ). 
+
+**Passo 4:**  Conecte a porta USB ( 3 ) do cabo de dados à porta USB 3.0 do PC.
+
+* Normalmente, a porta USB 3.0 é identificada pela cor azul. 
+
+![USB 3.0](fig\usb3.png)
+
+![](fig\info.svg) Geralmente, quando a conexão não é USB 3.0, o scanner não é reconhecido ou registra os pontos com muita dificuldade durante a digitalização.
+
+**Step 5:** Inserir o Dongle (8) na porta USB do PC.
+
+![](fig\info.svg) O dongle USB é a chave que permite o acesso ao software FreeScan; sem ele, o software e o scanner não funcionarão.
+
+![](fig\warn.svg) **Certifique-se de que os cabos não estejam soltos durante as operações acima. Recomenda-se o uso de ferramentas de fixação para evitar que o dispositivo fique offline.**
+
+**Certifique-se de estar usando o adaptador de energia correto (12V/5A).**
+
+![Fonte de Energia](fig\fonte_energia.png)
+
+**Passo 6:**  Ligue a fonte de energia na tomada (6).

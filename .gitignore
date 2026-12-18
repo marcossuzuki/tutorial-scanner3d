@@ -1,0 +1,5 @@
+.env
+.quarto
+_*
+/.quarto/
+**/*.quarto_ipynb
